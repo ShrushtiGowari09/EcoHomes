@@ -28,7 +28,7 @@ Built with **HTML, CSS, JavaScript, Bootstrap, and PHP**, the project demonstrat
 ---
 
 ## 📂 Project Structure
-'''bash 
+ ```bash
 EcoHomes/
 │── api/
 │ └── contact.php # Handles contact form submissions
@@ -39,18 +39,18 @@ EcoHomes/
 │── index.html # Main homepage
 │── contact_test.log # Local log file for enquiries
 │── README.md # Project documentation
-
+ ```
 
 ---
 
 ## 🚀 Getting Started
 
 ### 1️⃣ Clone the Repository
-
+ ```bash
 git clone https://github.com/ShrushtiGowari09/EcoHomes.git
 
 cd EcoHomes
-
+ ```
 ### 2️⃣ Run Locally
 
 Install XAMPP
@@ -60,8 +60,9 @@ Place the EcoHomes folder inside htdocs.
 Start Apache in XAMPP Control Panel.
 
 Visit in browser:
+ ```bash
 http://localhost/EcoHomes/
-
+ ```
 📧 Contact Form (Demo OTP)
 
 Enter details in the contact form.
@@ -74,7 +75,9 @@ Entries are saved in contact_test.log inside /api folder.
 ### 📌 Future Enhancements
 
 ✅ Connect to MySQL database for storing enquiries
+
 ✅ Enable real email sending via PHPMailer or SMTP
+
 ✅ Add user authentication for admin panel to view enquiries
 
 ---
